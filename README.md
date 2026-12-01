@@ -42,7 +42,7 @@
         <li>Implemented RFM customer segmentation and designed an interactive Power BI report[cite: 1].</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/Sourav7215/consumer-shopping-behavior-analysis..git"><strong>📂 GitHub Repo</strong></a> • 
+        <a href="https://https://github.com/Sourav7215/consumer-shopping-behavior-analysis"><strong>📂 GitHub Repo</strong></a> • 
         <a href="https://lnkd.in/p/gSd526xk"><strong>📝 LinkedIn Writeup</strong></a>
       </p>
     </td>
